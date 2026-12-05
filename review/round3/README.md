@@ -1,0 +1,99 @@
+# Rhody Stone Care: Round 3 review package
+
+Screenshots and previews of the **Round 3 preview**, captured from the live hidden preview. Nothing is published, the contact form is still inactive, and the preview restrictions (noindex, `robots.txt`, no CNAME) are unchanged.
+
+**The logo is pending approval.** Please look at `logo-final-preview-PENDING-APPROVAL.png` before treating it as final.
+
+## Capture details
+
+| | |
+|---|---|
+| Preview URL | https://alex-stengel.com/rhody-preview-urtzdj/ |
+| Repository | https://github.com/alexstengel/rhody-preview-urtzdj (branch `main`) |
+| Site commit (preview repo) | `6377c95` (the shots were taken one commit earlier, `67b9859`; the only change since is a one-line script that removes the `no-js` class before first paint, so nothing looks different) |
+| Local source commit | `2a5e19f` |
+| This folder | https://github.com/alexstengel/rhody-preview-urtzdj/tree/main/review/round3 |
+| Mobile viewport | 390×844 CSS px, device pixel ratio 2 |
+| Desktop viewport | 1440×900 CSS px, device pixel ratio 2 |
+| Motion | `prefers-reduced-motion: reduce`; the page was scrolled end to end first so lazy images loaded |
+
+## What changed in Round 3
+
+- **Mobile hero:** tighter spacing and headline line-height, the three bullets became one short trust line, both buttons stay side by side, and the first project photo now sits higher on the screen.
+- **Logo:** the vertical lines below STONE CARE are gone. The arch, RHODY and STONE CARE are one element, with no ornaments or tagline. The header version was rebuilt so the arch is complete and not clipped. Based only on the original reference.
+- **Favicon:** new simplified arch-and-R mark, tested at 16/32/48/180 px.
+- **Before/after:** heading “See the Difference for Yourself.”, the new description, the unretouched-photo note moved to a smaller caption, conversational project text, a 48 px slider handle, 44 px buttons, and labels that stay visible.
+- **Mobile fixes:** quote button no longer wraps on Privacy/404; header is solid and anchors land below it; the open menu is an opaque full-height panel; the contact intro is shorter so the form starts higher; spacing is consistent.
+- **Contact:** new heading and intro, extra paragraphs removed, same fields, the email photo follow-up note kept, form still inactive.
+- **Technical:** preview-only social image and URL metadata, fixed a mobile layout shift, theme color matches the navy, checklist added.
+
+## Lighthouse (live preview)
+
+| | Performance | Accessibility | Best practices | SEO |
+|---|---|---|---|---|
+| Mobile | 96 | 100 | 100 | 69 |
+| Desktop | 100 | 100 | 100 | 69 |
+
+SEO is 69 only because the preview is deliberately blocked from indexing (`noindex`). It is expected to be 100 after launch, when the restrictions are removed.
+
+## Files
+
+| File | Description | GitHub | Raw |
+|---|---|---|---|
+| `logo-final-preview-PENDING-APPROVAL.png` | **Final logo, full size (2400×1866 px)**, on white. Marked pending approval. Not approved until Alex says so. | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/logo-final-preview-PENDING-APPROVAL.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/logo-final-preview-PENDING-APPROVAL.png) |
+| `logo-original-vs-final.png` | Original reference next to the Round 3 logo (the lower vertical lines are gone) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/logo-original-vs-final.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/logo-original-vs-final.png) |
+| `favicon-preview.png` | New favicon / app icon: two peach arches over a white serif R on navy | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/favicon-preview.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/favicon-preview.png) |
+| `favicon-small-size-test.png` | Favicon at 16, 32, 48 and 180 px on light and dark backgrounds, plus 6× enlargements | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/favicon-small-size-test.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/favicon-small-size-test.png) |
+| `launch-checklist.md` | Launch-readiness checklist (technical tasks vs. business decisions needing Alex) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/launch-checklist.md) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/launch-checklist.md) |
+| `mobile-hero.jpg` | Mobile hero (390×844): tighter headline, two buttons, one trust line, photo higher | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-hero.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-hero.jpg) |
+| `desktop-hero.jpg` | Desktop hero (1440×900) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-hero.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-hero.jpg) |
+| `mobile-menu-closed.png` | Mobile header, menu closed | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-menu-closed.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-menu-closed.png) |
+| `mobile-menu-open.png` | Mobile menu open: opaque full-height panel, no hero buttons showing through | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-menu-open.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-menu-open.png) |
+| `mobile-before-after.jpg` | Mobile before/after section, new heading and description | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-before-after.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-before-after.jpg) |
+| `desktop-before-after.jpg` | Desktop before/after section | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-before-after.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-before-after.jpg) |
+| `mobile-before-after-slider-30.jpg` | Mobile slider after tapping at 30% (48 px handle, Before/After labels visible) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-before-after-slider-30.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-before-after-slider-30.jpg) |
+| `desktop-before-after-slider-30.jpg` | Desktop slider at 30% | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-before-after-slider-30.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-before-after-slider-30.jpg) |
+| `mobile-projects.jpg` | Mobile “Our Work” projects with the conversational descriptions | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-projects.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-projects.jpg) |
+| `desktop-projects.jpg` | Desktop “Our Work” projects | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-projects.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-projects.jpg) |
+| `mobile-contact.png` | Mobile contact section: the form starts higher | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-contact.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-contact.png) |
+| `desktop-contact.png` | Desktop contact section | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-contact.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-contact.png) |
+| `mobile-privacy-header.png` | Mobile Privacy page header: “Get a Free Quote” button no longer wraps | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-privacy-header.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-privacy-header.png) |
+| `mobile-404-header.png` | Mobile 404 page header | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-404-header.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-404-header.png) |
+| `desktop-privacy-header.png` | Desktop Privacy page header | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-privacy-header.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-privacy-header.png) |
+| `desktop-404-header.png` | Desktop 404 page header | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-404-header.png) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-404-header.png) |
+| `mobile-full.jpg` | Full homepage, mobile (one very tall image; use the numbered segments below if it will not open) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full.jpg) |
+| `desktop-full.jpg` | Full homepage, desktop (one very tall image; use the numbered segments below if it will not open) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full.jpg) |
+| `lighthouse-mobile.html` | Lighthouse report, mobile, run on the live preview (download to view) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/lighthouse-mobile.html) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/lighthouse-mobile.html) |
+| `lighthouse-desktop.html` | Lighthouse report, desktop, run on the live preview (download to view) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/lighthouse-desktop.html) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/lighthouse-desktop.html) |
+| `desktop-full-01.jpg` | Full homepage segment 01 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-01.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-01.jpg) |
+| `desktop-full-02.jpg` | Full homepage segment 02 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-02.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-02.jpg) |
+| `desktop-full-03.jpg` | Full homepage segment 03 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-03.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-03.jpg) |
+| `desktop-full-04.jpg` | Full homepage segment 04 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-04.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-04.jpg) |
+| `desktop-full-05.jpg` | Full homepage segment 05 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-05.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-05.jpg) |
+| `desktop-full-06.jpg` | Full homepage segment 06 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-06.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-06.jpg) |
+| `desktop-full-07.jpg` | Full homepage segment 07 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-07.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-07.jpg) |
+| `desktop-full-08.jpg` | Full homepage segment 08 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-08.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-08.jpg) |
+| `desktop-full-09.jpg` | Full homepage segment 09 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-09.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-09.jpg) |
+| `desktop-full-10.jpg` | Full homepage segment 10 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-10.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-10.jpg) |
+| `desktop-full-11.jpg` | Full homepage segment 11 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-11.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-11.jpg) |
+| `desktop-full-12.jpg` | Full homepage segment 12 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-12.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-12.jpg) |
+| `desktop-full-13.jpg` | Full homepage segment 13 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-13.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-13.jpg) |
+| `desktop-full-14.jpg` | Full homepage segment 14 (desktop) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/desktop-full-14.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/desktop-full-14.jpg) |
+| `mobile-full-01.jpg` | Full homepage segment 01 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-01.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-01.jpg) |
+| `mobile-full-02.jpg` | Full homepage segment 02 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-02.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-02.jpg) |
+| `mobile-full-03.jpg` | Full homepage segment 03 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-03.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-03.jpg) |
+| `mobile-full-04.jpg` | Full homepage segment 04 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-04.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-04.jpg) |
+| `mobile-full-05.jpg` | Full homepage segment 05 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-05.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-05.jpg) |
+| `mobile-full-06.jpg` | Full homepage segment 06 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-06.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-06.jpg) |
+| `mobile-full-07.jpg` | Full homepage segment 07 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-07.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-07.jpg) |
+| `mobile-full-08.jpg` | Full homepage segment 08 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-08.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-08.jpg) |
+| `mobile-full-09.jpg` | Full homepage segment 09 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-09.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-09.jpg) |
+| `mobile-full-10.jpg` | Full homepage segment 10 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-10.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-10.jpg) |
+| `mobile-full-11.jpg` | Full homepage segment 11 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-11.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-11.jpg) |
+| `mobile-full-12.jpg` | Full homepage segment 12 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-12.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-12.jpg) |
+| `mobile-full-13.jpg` | Full homepage segment 13 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-13.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-13.jpg) |
+| `mobile-full-14.jpg` | Full homepage segment 14 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-14.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-14.jpg) |
+| `mobile-full-15.jpg` | Full homepage segment 15 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-15.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-15.jpg) |
+| `mobile-full-16.jpg` | Full homepage segment 16 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-16.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-16.jpg) |
+| `mobile-full-17.jpg` | Full homepage segment 17 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-17.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-17.jpg) |
+| `mobile-full-18.jpg` | Full homepage segment 18 (mobile) | [View](https://github.com/alexstengel/rhody-preview-urtzdj/blob/main/review/round3/mobile-full-18.jpg) | [Raw](https://raw.githubusercontent.com/alexstengel/rhody-preview-urtzdj/main/review/round3/mobile-full-18.jpg) |
