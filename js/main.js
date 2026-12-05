@@ -12,6 +12,7 @@
   function setOpen(open) {
     toggle.setAttribute("aria-expanded", String(open));
     nav.classList.toggle("is-open", open);
+    document.documentElement.classList.toggle("menu-open", open && !mq.matches);
     toggle.querySelector(".nav-toggle-label").textContent = open ? "Close" : "Menu";
   }
   toggle.addEventListener("click", function () {
