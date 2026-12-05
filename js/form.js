@@ -41,8 +41,8 @@
       if (!v.trim()) return "";
       return v.replace(/\D/g, "").length >= 10 ? "" : "Please enter a full phone number, or leave this blank.";
     },
-    "f-location": function (v) { return v.trim().length >= 3 ? "" : "Please tell us the cemetery or property location."; },
-    "f-type": function (v) { return v ? "" : "Please choose the type of stone or monument."; },
+    "f-location": function (v) { return v.trim().length >= 3 ? "" : "Please tell us the cemetery or town."; },
+    "f-type": function (v) { return ""; },
     "f-message": function (v) { return v.trim().length >= 10 ? "" : "Please describe the work you'd like (a sentence or two is fine)."; }
   };
 

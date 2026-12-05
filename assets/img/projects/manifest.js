@@ -37,7 +37,7 @@ window.RSC_PHOTOS = {
       "h": 1200
      },
      "ratio": "900/1200",
-     "caption": "Front face, before and after cleaning with D/2 and soft brushes.",
+     "caption": "Before and after cleaning. These are the original photos, with no retouching.",
      "source": "01 (before), 02 (after)"
     }
    ],
@@ -125,7 +125,7 @@ window.RSC_PHOTOS = {
       "h": 900
      },
      "ratio": "900/900",
-     "caption": "Front face, before and after cleaning with D/2 and soft brushes.",
+     "caption": "Before and after cleaning. The difference is modest, and the photos were taken from slightly different angles.",
      "source": "05 (before), 03 (after)"
     }
    ],
@@ -170,7 +170,7 @@ window.RSC_PHOTOS = {
       "h": 1200
      },
      "ratio": "900/1200",
-     "caption": "Front face, before and after cleaning with D/2 and soft brushes.",
+     "caption": "Before and after cleaning. The photos were taken from slightly different angles and distances.",
      "source": "13 (before), 14 (after)"
     }
    ],
@@ -235,7 +235,7 @@ window.RSC_PHOTOS = {
       "h": 1200
      },
      "ratio": "900/1200",
-     "caption": "Front face, before and after cleaning with D/2 and soft brushes.",
+     "caption": "Before and after cleaning. The photos were taken from slightly different angles.",
      "source": "07 (before), 06 (after)"
     }
    ],
@@ -286,7 +286,7 @@ window.RSC_PHOTOS = {
       "h": 1200
      },
      "ratio": "900/1200",
-     "caption": "Front face, before and after cleaning with D/2 and soft brushes.",
+     "caption": "Before and after cleaning. These photos were taken from clearly different angles, so the slider is a useful comparison rather than a perfect match.",
      "source": "11 (before), 12 (after)"
     }
    ],
@@ -331,7 +331,7 @@ window.RSC_PHOTOS = {
       "h": 1200
      },
      "ratio": "900/1200",
-     "caption": "Blank back of a curved-top marble monument, before and after cleaning.",
+     "caption": "Before and after cleaning on the blank back of this monument. The photos were taken from slightly different angles.",
      "source": "15 (before), 09 (after)"
     }
    ],

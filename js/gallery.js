@@ -120,16 +120,21 @@
     var mount = project.querySelector("[data-media]");
     var title = (project.querySelector("h3") || {}).textContent || "project";
     var p = (data.projects || {})[key] || {};
+    var show = project.getAttribute("data-show") || "all";
     var pairs = p.pairs || [], photos = (p.photos || []).concat(p.stills || []), videos = p.videos || [];
     var wide = [], gridVideos = [];
     videos.forEach(function (v) { (v.w && v.h && v.w >= v.h ? wide : gridVideos).push(v); });
-    pairs.forEach(function (pair) { mount.appendChild(comparePair(pair, title)); });
-    wide.forEach(function (v) { mount.appendChild(videoFigure(v, title)); });
-    if (photos.length || gridVideos.length) {
-      var grid = el("div", { "class": "media-grid" });
-      gridVideos.forEach(function (v) { grid.appendChild(videoFigure(v, title)); });
-      photos.forEach(function (ph) { grid.appendChild(figure(ph, title)); });
-      mount.appendChild(grid);
+    if (show !== "extras") {
+      pairs.forEach(function (pair) { mount.appendChild(comparePair(pair, title)); });
+    }
+    if (show !== "slider") {
+      wide.forEach(function (v) { mount.appendChild(videoFigure(v, title)); });
+      if (photos.length || gridVideos.length) {
+        var grid = el("div", { "class": "media-grid" });
+        gridVideos.forEach(function (v) { grid.appendChild(videoFigure(v, title)); });
+        photos.forEach(function (ph) { grid.appendChild(figure(ph, title)); });
+        mount.appendChild(grid);
+      }
     }
   });
 })();
