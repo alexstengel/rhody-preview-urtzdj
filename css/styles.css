@@ -56,7 +56,7 @@ a:hover{color:var(--accent)}
 .site-header{position:sticky;top:0;z-index:50;background:var(--ivory);border-bottom:1px solid var(--stone-200)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:var(--header-h);gap:var(--s4)}
 .brand{display:inline-flex;align-items:center;text-decoration:none}
-.brand-logo{height:54px;width:auto}
+.brand-logo{height:62px;width:auto}
 .header-inner .btn-sm{padding:.5rem 1rem}
 .nav-toggle{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.4rem .9rem;border:1.5px solid var(--navy);border-radius:999px;background:transparent;color:var(--navy);font:600 .95rem var(--font-sans);cursor:pointer}
 .nav-toggle-bars,.nav-toggle-bars::before,.nav-toggle-bars::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .2s}
@@ -223,7 +223,7 @@ input[type=file]{font:inherit;font-size:.95rem;max-width:100%}
 .site-footer{background:var(--navy-800);color:#C9D2DE;padding:var(--s7) 0 var(--s6)}
 .site-footer a{color:#fff}
 .footer-grid{display:grid;gap:var(--s5)}
-.footer-logo{width:min(100%,260px);height:auto;background:#fff;padding:14px 16px;border-radius:var(--radius)}
+.footer-logo{width:min(100%,240px);height:auto}
 .footer-tag{font:400 1rem var(--font-sans);color:var(--peach);margin:var(--s3) 0 0;max-width:22em}
 .footer-links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5)}
 .footer-links a{text-decoration:none;font-weight:600}
@@ -249,7 +249,7 @@ input[type=file]{font:inherit;font-size:.95rem;max-width:100%}
   .hero-actions .btn{padding:.75rem 1.4rem;font-size:1rem;min-height:48px}
   .hero-trust{text-align:left;font-size:.9375rem}
   .lede{font-size:var(--fs-lg)}
-  .brand-logo{height:60px}
+  .brand-logo{height:62px}
   .hero{padding-top:var(--s5)}
   .footer-grid{grid-template-columns:1.2fr 1fr;align-items:start}
   .footer-meta{grid-column:1/-1}
@@ -257,7 +257,7 @@ input[type=file]{font:inherit;font-size:.95rem;max-width:100%}
 /* ---- desktop ---- */
 @media (min-width:1000px){
   :root{--header-h:88px;--section-y:5.5rem}
-  .brand-logo{height:66px}
+  .brand-logo{height:80px}
   .nav-toggle{display:none}
   .site-nav{position:static;display:block;background:none;border:0;box-shadow:none}
   .site-nav ul{display:flex;align-items:center;gap:var(--s5);padding:0}
