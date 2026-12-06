@@ -195,6 +195,17 @@ html.menu-open{overflow:hidden}
 .quote-grid{display:grid;gap:var(--s6)}
 .quote-intro p{color:var(--muted)}
 .quote-form{background:var(--paper);border:1px solid var(--stone-200);border-radius:var(--radius-lg);padding:var(--s5);box-shadow:var(--shadow)}
+.stone-where{margin:0 0 var(--s4);padding:var(--s4) var(--s4) .15rem;border:1px solid var(--stone-200);border-radius:var(--radius);min-width:0}
+.stone-where legend,.photo-q legend{font-weight:600;color:var(--navy);padding:0 .35rem}
+.photo-q{border:0;margin:0 0 var(--s4);padding:0;min-width:0}
+.photo-q legend{margin-bottom:.35rem}
+.more-location{margin:0 0 var(--s4)}
+.more-location summary{cursor:pointer;font-weight:600;color:var(--navy);font-size:.95rem;padding:.35rem 0;min-height:44px;display:flex;align-items:center}
+.more-location[open] summary{margin-bottom:var(--s3)}
+.field--radios{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5)}
+.field--radios .radio{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin:0;font-weight:400;color:var(--ink);cursor:pointer}
+.field--radios input{width:20px;height:20px;accent-color:var(--navy);flex:none;margin:0}
+.photo-email-note{margin-top:.5rem}
 .field{margin-bottom:var(--s4)}
 .field-row{display:grid;gap:0 var(--s4)}
 label{display:block;font-weight:600;color:var(--navy);margin-bottom:.35rem}

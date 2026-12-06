@@ -1,5 +1,5 @@
 /* Quote request form: validation, spam protection hooks, and submission to Web3Forms (or a custom endpoint).
-   Setup lives in js/config.js. No private email address appears anywhere in the site source. */
+   Setup lives in js/config.js. The inquiry address hello@rhodystonecare.com is used only for photo follow-up. */
 (function () {
   "use strict";
   var cfg = window.RSC_CONFIG || {};
@@ -41,7 +41,14 @@
       if (!v.trim()) return "";
       return v.replace(/\D/g, "").length >= 10 ? "" : "Please enter a full phone number, or leave this blank.";
     },
-    "f-location": function (v) { return v.trim().length >= 3 ? "" : "Please tell us the cemetery or town."; },
+    "f-cemetery": function (v) { return v.trim().length >= 3 ? "" : "Please tell us the cemetery name and town."; },
+    "f-year": function (v) {
+      if (!v.trim()) return "";
+      if (!/^\d{4}$/.test(v.trim())) return "Please enter a four-digit year, or leave this blank.";
+      var y = parseInt(v.trim(), 10);
+      if (y < 1700 || y > 2027) return "Please enter a year between 1700 and 2027, or leave this blank.";
+      return "";
+    },
     "f-type": function (v) { return ""; },
     "f-message": function (v) { return v.trim().length >= 10 ? "" : "Please describe the work you'd like (a sentence or two is fine)."; }
   };
@@ -52,6 +59,45 @@
     if (!input || !err) return;
     if (msg) { input.setAttribute("aria-invalid", "true"); err.textContent = msg; err.hidden = false; }
     else { input.removeAttribute("aria-invalid"); err.textContent = ""; err.hidden = true; }
+  }
+  function headstoneOrPlotMsg() {
+    var name = (document.getElementById("f-headstone").value || "").trim();
+    var plot = (document.getElementById("f-plot").value || "").trim();
+    if (name.length >= 2 || plot.length >= 1) return "";
+    return "Please enter the name on the headstone, or a section, lot, or plot number.";
+  }
+  function setHeadstoneError(msg) {
+    setError("f-headstone", msg);
+    var plot = document.getElementById("f-plot");
+    if (plot) {
+      if (msg) plot.setAttribute("aria-invalid", "true");
+      else plot.removeAttribute("aria-invalid");
+    }
+  }
+  function photosMsg() {
+    var checked = form.querySelector('input[name="has_photos"]:checked');
+    return checked ? "" : "Please tell us whether you have a photo of the stone.";
+  }
+  function setPhotosError(msg) {
+    var err = document.getElementById("f-photos-err");
+    var yes = document.getElementById("f-photos-yes");
+    var no = document.getElementById("f-photos-no");
+    if (!err) return;
+    if (msg) {
+      if (yes) yes.setAttribute("aria-invalid", "true");
+      if (no) no.setAttribute("aria-invalid", "true");
+      err.textContent = msg; err.hidden = false;
+    } else {
+      if (yes) yes.removeAttribute("aria-invalid");
+      if (no) no.removeAttribute("aria-invalid");
+      err.textContent = ""; err.hidden = true;
+    }
+  }
+  function togglePhotoNote() {
+    var note = document.getElementById("photo-email-note");
+    var yes = document.getElementById("f-photos-yes");
+    if (!note) return;
+    note.hidden = !(yes && yes.checked);
   }
   function validateFiles() {
     if (!cfg.allowUploads || !fileInput || !fileInput.files.length) return "";
@@ -69,18 +115,49 @@
 
   Object.keys(rules).forEach(function (id) {
     var input = document.getElementById(id);
+    if (!input) return;
     input.addEventListener("blur", function () { if (input.value || input.getAttribute("aria-invalid")) setError(id, rules[id](input.value)); });
     input.addEventListener("input", function () { if (input.getAttribute("aria-invalid")) setError(id, rules[id](input.value)); });
   });
+  ["f-headstone", "f-plot"].forEach(function (id) {
+    var input = document.getElementById(id);
+    if (!input) return;
+    input.addEventListener("blur", function () { setHeadstoneError(headstoneOrPlotMsg()); });
+    input.addEventListener("input", function () {
+      if (document.getElementById("f-headstone").getAttribute("aria-invalid") || document.getElementById("f-plot").getAttribute("aria-invalid")) {
+        setHeadstoneError(headstoneOrPlotMsg());
+      }
+    });
+  });
+  form.querySelectorAll('input[name="has_photos"]').forEach(function (el) {
+    el.addEventListener("change", function () { setPhotosError(""); togglePhotoNote(); });
+  });
+  togglePhotoNote();
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var errors = [];
     Object.keys(rules).forEach(function (id) {
-      var msg = rules[id](document.getElementById(id).value);
+      var input = document.getElementById(id);
+      if (!input) return;
+      var msg = rules[id](input.value);
       setError(id, msg);
       if (msg) errors.push({ id: id, msg: msg });
     });
+    var locMsg = headstoneOrPlotMsg();
+    setHeadstoneError(locMsg);
+    if (locMsg) {
+      var focusId = (document.getElementById("f-headstone").value || "").trim() ? "f-plot" : "f-headstone";
+      errors.push({ id: focusId, msg: locMsg });
+      // If the plot is the only way to satisfy this, open the optional details.
+      if (focusId === "f-plot") {
+        var more = form.querySelector(".more-location");
+        if (more) more.open = true;
+      }
+    }
+    var pMsg = photosMsg();
+    setPhotosError(pMsg);
+    if (pMsg) errors.push({ id: "f-photos-yes", msg: pMsg });
     var fileMsg = validateFiles();
     setError("f-attachment", fileMsg);
     if (fileMsg) errors.push({ id: "f-attachment", msg: fileMsg });
@@ -124,7 +201,8 @@
       .then(function (r) {
         if (r.ok && r.json && r.json.success !== false) {
           form.reset();
-          showStatus("success", "<strong>Thank you. Your request has been sent.</strong><br>We'll reply by email as soon as we can. If you have photos of the stone, you can send them when we reply.", true);
+          togglePhotoNote();
+          showStatus("success", "<strong>Thank you. Your request has been sent.</strong><br>We'll reply by email as soon as we can. If you have photos, you can send them to <a href=\"mailto:hello@rhodystonecare.com\">hello@rhodystonecare.com</a>.", true);
         } else {
           throw new Error((r.json && r.json.message) || "Request failed");
         }

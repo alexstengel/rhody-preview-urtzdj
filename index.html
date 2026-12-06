@@ -257,7 +257,7 @@
           </details>
           <details>
             <summary>What does gravestone cleaning cost?</summary>
-            <p>Every stone is different, so pricing starts with a free estimate. The quote depends on the monument’s size, material and condition, how much cleaning is involved, travel distance, accessibility, and the time and supplies needed. After you request a quote, you can email photos of the stone so we can take a closer look. There’s no obligation to book.</p>
+            <p>Every stone is different, so pricing starts with a free estimate. The quote depends on the monument’s size, material and condition, how much cleaning is involved, travel distance, accessibility, and the time and supplies needed. After you request a quote, you can email photos of the stone to hello@rhodystonecare.com so we can take a closer look. There’s no obligation to book.</p>
           </details>
           <details>
             <summary>Will cleaning damage an old headstone?</summary>
@@ -273,7 +273,7 @@
           </details>
           <details>
             <summary>Can you clean other kinds of stone?</summary>
-            <p>Possibly. Gravestones and memorials are our focus. For a stone bench, garden feature, or something else, send a photo and a few details. We’ll only take on work that suits gentle cleaning methods.</p>
+            <p>Possibly. Gravestones and memorials are our focus. For a stone bench, garden feature, or something else, email a photo to hello@rhodystonecare.com and a few details. We’ll only take on work that suits gentle cleaning methods.</p>
           </details>
           <details>
             <summary>Do I need cemetery permission?</summary>
@@ -293,7 +293,7 @@
           <p class="eyebrow">Request a Quote</p>
           <h2 id="quote-title">Have a Stone That Could Use Some Attention?</h2>
           <p>Tell us a little about it. We’ll take a look and get back to you with a free, no-pressure quote.</p>
-          <p class="small quote-photos-note">Have photos? No need to attach them here. We’ll reply by email and you can send them then.</p>
+          <p class="small quote-photos-note">Have photos? After you send this, you can email them to <a href="mailto:hello@rhodystonecare.com">hello@rhodystonecare.com</a>.</p>
         </div>
 
         <form class="quote-form" id="quote-form" novalidate>
@@ -315,12 +315,38 @@
             <input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="f-phone-err">
             <p class="field-error" id="f-phone-err" hidden></p>
           </div>
-          <div class="field">
-            <label for="f-location">Cemetery or town <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-location" name="location" type="text" required aria-describedby="f-location-hint f-location-err" placeholder="e.g., cemetery name and town">
-            <p class="field-hint" id="f-location-hint">The cemetery name and town are perfect. A section or row helps if you have it.</p>
-            <p class="field-error" id="f-location-err" hidden></p>
-          </div>
+          <fieldset class="stone-where">
+            <legend>Where is the stone?</legend>
+            <div class="field">
+              <label for="f-cemetery">Cemetery name and town <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-cemetery" name="cemetery" type="text" required aria-describedby="f-cemetery-hint f-cemetery-err" placeholder="e.g., cemetery name and town" autocomplete="off">
+              <p class="field-hint" id="f-cemetery-hint">Both the cemetery name and the town help us find it.</p>
+              <p class="field-error" id="f-cemetery-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-headstone">Name on the headstone</label>
+              <input id="f-headstone" name="headstone_name" type="text" aria-describedby="f-headstone-hint f-headstone-err" placeholder="e.g., the family name" autocomplete="off">
+              <p class="field-hint" id="f-headstone-hint">Required unless you have a section, lot, or plot number — add that under more location details.</p>
+              <p class="field-error" id="f-headstone-err" hidden></p>
+            </div>
+            <details class="more-location">
+              <summary>More location details (optional)</summary>
+              <div class="field">
+                <label for="f-year">Approximate year of death <span class="optional">(optional)</span></label>
+                <input id="f-year" name="year_of_death" type="text" inputmode="numeric" maxlength="4" aria-describedby="f-year-err" autocomplete="off">
+                <p class="field-error" id="f-year-err" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-plot">Section, lot, or plot number <span class="optional">(optional)</span></label>
+                <input id="f-plot" name="plot" type="text" aria-describedby="f-plot-err" placeholder="e.g., Section C, lot 12" autocomplete="off">
+                <p class="field-error" id="f-plot-err" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-loc-details">Additional location details <span class="optional">(optional)</span></label>
+                <textarea id="f-loc-details" name="location_details" rows="2" placeholder="e.g., near the chapel, third row from the road"></textarea>
+              </div>
+            </details>
+          </fieldset>
           <div class="field">
             <label for="f-type">Type of monument <span class="optional">(optional)</span></label>
             <select id="f-type" name="stone_type" aria-describedby="f-type-err">
@@ -341,10 +367,15 @@
             <p class="field-error" id="f-message-err" hidden></p>
           </div>
 
-          <div class="field field--check">
-            <input id="f-photos" name="has_photos" type="checkbox" value="Yes">
-            <label for="f-photos">I have photos of the stone I can send by email once you reply</label>
-          </div>
+          <fieldset class="field photo-q">
+            <legend>Do you have a photo of the stone? <span class="req" aria-hidden="true">*</span></legend>
+            <div class="field--radios" role="radiogroup" aria-describedby="f-photos-err">
+              <label class="radio" for="f-photos-yes"><input id="f-photos-yes" name="has_photos" type="radio" value="Yes"> Yes</label>
+              <label class="radio" for="f-photos-no"><input id="f-photos-no" name="has_photos" type="radio" value="No"> No</label>
+            </div>
+            <p class="field-hint photo-email-note" id="photo-email-note" hidden>Great, you can email photos to <a href="mailto:hello@rhodystonecare.com">hello@rhodystonecare.com</a> after you send this.</p>
+            <p class="field-error" id="f-photos-err" hidden></p>
+          </fieldset>
           <div class="field" id="upload-field" hidden>
             <label for="f-attachment">Photos <span class="optional">(optional, up to 3 images, 5&nbsp;MB each)</span></label>
             <input id="f-attachment" name="attachment" type="file" accept="image/jpeg,image/png,image/heic,image/webp" multiple aria-describedby="f-attachment-err">
