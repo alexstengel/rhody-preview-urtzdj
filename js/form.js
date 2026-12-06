@@ -155,9 +155,6 @@
         if (more) more.open = true;
       }
     }
-    var pMsg = photosMsg();
-    setPhotosError(pMsg);
-    if (pMsg) errors.push({ id: "f-photos-yes", msg: pMsg });
     var fileMsg = validateFiles();
     setError("f-attachment", fileMsg);
     if (fileMsg) errors.push({ id: "f-attachment", msg: fileMsg });
@@ -190,7 +187,7 @@
     if (cfg.web3formsAccessKey) fd.append("access_key", cfg.web3formsAccessKey);
     fd.append("subject", cfg.subject || "New quote request");
     fd.append("from_name", "Rhody Stone Care website");
-    if (!fd.get("has_photos")) fd.set("has_photos", "No");
+    if (!fd.get("has_photos")) fd.set("has_photos", "Not specified");
 
     submit.disabled = true;
     var label = submit.textContent; submit.textContent = "Sending…";
